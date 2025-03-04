@@ -1,0 +1,41 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+/* Center the page title */
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #343a40;
+}
+
+/* Style for the article list */
+.list-group-item {
+  border-radius: 10px;
+  padding: 12px 20px;
+  transition: background 0.3s ease-in-out;
+}
+
+.list-group-item:hover {
+  background: #f8f9fa;
+}
+
+/* Make delete button inline */
+.delete-form {
+  display: inline;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
